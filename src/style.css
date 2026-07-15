@@ -1,0 +1,33 @@
+:root {
+  background: #03060c;
+  color: #e6edf3;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #03060c;
+}
+
+#app {
+  display: grid;
+  place-items: center;
+}
+
+canvas {
+  display: block;
+  width: min(100vw, 177.7778vh);
+  height: min(56.25vw, 100vh);
+  background: #03060c;
+  image-rendering: pixelated;
+  outline: none;
+}

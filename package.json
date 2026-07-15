@@ -3,7 +3,15 @@
   "version": "0.1.0",
   "private": true,
   "description": "Fathom — a bioluminescent deep-sea maze chase that runs entirely in the browser.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
   "devDependencies": {
-    "playwright": "1.61.0"
+    "@types/node": "^26.1.1",
+    "playwright": "1.61.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.1.4"
   }
 }
